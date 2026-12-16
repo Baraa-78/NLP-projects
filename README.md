@@ -2,7 +2,7 @@
 
 ### 1. 🕌 Arabic Text Classification
 
-Fine-tuned **CAMeLBERT** model for Arabic text classification, achieving **F1 score = 0.6310**.
+Fine-tuned **CAMeLBERT** model for Arabic text classification.
 
 <img src="./Arabic-text-classification/UI_image.jpg" alt="Arabic Text Classification UI" height="500" />
 
