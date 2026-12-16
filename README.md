@@ -4,7 +4,7 @@
 
 Fine-tuned **CAMeLBERT** model for Arabic text classification, achieving **F1 score = 0.6310**.
 
-![Arabic Text Classification UI](./Arabic-text-classification/UI_image.jpg)
+<img src="./Arabic-text-classification/UI_image.jpg" alt="Arabic Text Classification UI" height="500" />
 
 
 - 🔗 **Web Page:** [https://huggingface.co/spaces/Baraa78/Arabic-text-classification](https://huggingface.co/spaces/Baraa78/Arabic-text-classification)
